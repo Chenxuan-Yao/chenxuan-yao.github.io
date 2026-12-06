@@ -48,14 +48,14 @@ description: Chenxuan Yao is a Ph.D. student at Huazhong University of Science a
 
 ## Honors
 
-- National Encouragement Scholarship (国家励志奖学金)
-- Outstanding Graduate (优秀毕业生)
-- University-level Three-Good Student (校三好学生)
-- Distinguished Undergraduate Student (本科生特优生)
-- Outstanding Student Leader (优秀学生干部)
-- Outstanding Volunteer (优秀志愿者)
-- Science and Technology Innovation Scholarship (科技创新奖学金)
-- Academic Excellence Scholarship (学习优秀奖学金)
+- National Encouragement Scholarship
+- Outstanding Graduate
+- University-level Three-Good Student
+- Distinguished Undergraduate Student
+- Outstanding Student Leader
+- Outstanding Volunteer
+- Science and Technology Innovation Scholarship
+- Academic Excellence Scholarship
 
 ## Experience
 
