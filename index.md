@@ -65,7 +65,7 @@ description: Chenxuan Yao is a Ph.D. student at Huazhong University of Science a
 
 ## Academic Service
 
-- Artifact Evaluation Committee Member in USENIX Annual Technical Conference (ATC), 2026.
+- Artifact Evaluation Committee Member, USENIX ATC 2026.
 
 ## Awards
 
