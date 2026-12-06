@@ -18,7 +18,7 @@ Research interests: AI infrastructure, Storage for AI.
 
 - **Chenxuan Yao**, F. Liu, Y. Hu, Z. Liu, et al.   
   **LowDiff: Efficient Frequent Checkpointing via Low-Cost Differential for High-Performance Distributed Training Systems.**  
-  *SC, 2025. (The first CCF-A systems conference paper led by an undergraduate first author from HUST.)*
+  *SC, 2025. (The First CCF-A systems paper led by an undergrad from HUST)*
 
 <!-- - **Chenxuan Yao**, L. Luo, E. Xu, Y. Hu, et al.   
   **Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU.**  
