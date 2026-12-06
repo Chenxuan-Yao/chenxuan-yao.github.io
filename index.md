@@ -77,4 +77,4 @@ Research interests: AI infrastructure, Storage for AI.
 
 ## About Me
 
-Beyond research, I'm passionate about all things computing. I enjoy keeping up with the latest launches and trends in laptops, smartphones, Hi-Fi audio (especially music by Kay Tse, Miriam Yeung, AGA, and Gin Lee), and PC hardware, as well as tinkering with Linux and NAS systems (which occasionally end up breaking my own devices). If you're also into tech and hardware tinkering, feel free to reach out!
+Beyond research, I'm passionate about all things computing. I enjoy keeping up with the latest launches and trends in laptops, smartphones, PC hardware, and Hi-Fi audio (especially music by Kay Tse, Miriam Yeung, AGA, and Gin Lee). I also manage a dozen or so servers in our lab, taking care of their GPUs, CPUs, and SSDs (although they don't always cooperate). If you're also into tech and hardware tinkering, feel free to reach out!

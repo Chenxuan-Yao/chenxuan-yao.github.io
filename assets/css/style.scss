@@ -52,3 +52,12 @@ header p {
     width: 180px;
   }
 }
+
+.view {
+  display: none !important;
+}
+
+// Hide theme footer
+footer {
+  display: none !important;
+}
