@@ -69,9 +69,9 @@ description: Chenxuan Yao is a Ph.D. student at Huazhong University of Science a
 
 ## Awards
 
-- National Undergraduate Computer Systems Capability Competition: First Prize (1st Place Nationwide).
-- National Undergraduate Information Storage Technology Competition – Challenge Track: Second Prize (3rd Place Nationwide).
-- National Undergraduate Information Storage Technology Competition – Open Track: Third Prize (4th Place Nationwide).
+- National Undergraduate Computer Systems Capability Competition: First Prize.
+- National Undergraduate Information Storage Technology Competition – Challenge Track: Second Prize.
+- National Undergraduate Information Storage Technology Competition – Open Track: Third Prize.
 
 ## About Me
 
