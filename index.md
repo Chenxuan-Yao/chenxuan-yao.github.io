@@ -65,7 +65,16 @@ Research interests: AI infrastructure, Storage for AI.
 - **Huawei Storage Media Lab (ICT BG):** Intern, Shanghai, China (Mar. 2026 – Jul. 2026) — *Outstanding Intern*
 - **Intellinine:** Intern, Wuhan, China (Dec. 2024 – Jun. 2025)
 
-## Skills
+## Academic Service
 
-- **Programming:** Python, C++, CUDA
-- **Interests:** Swimming, Cooking, and Cantonese Music (e.g., Kay Tse, Miriam Yeung, AGA, and Gin Lee).
+- Artifact Evaluation Committee Member in USENIX Annual Technical Conference (ATC), 2026.
+
+## Awards
+
+- National Undergraduate Computer Systems Capability Competition: First Prize (1st Place Nationwide).
+- National Undergraduate Information Storage Technology Competition – Challenge Track: Second Prize (3rd Place Nationwide).
+- National Undergraduate Information Storage Technology Competition – Open Track: Third Prize (4th Place Nationwide).
+
+## About Me
+
+Beyond research, I'm passionate about all things computing. I enjoy keeping up with the latest launches and trends in laptops, smartphones, Hi-Fi audio (especially music by Kay Tse, Miriam Yeung, AGA, and Gin Lee), and PC hardware, as well as tinkering with Linux and NAS systems (which occasionally end up breaking my own devices). If you're also into tech and hardware tinkering, feel free to reach out!

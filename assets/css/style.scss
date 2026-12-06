@@ -24,6 +24,15 @@ header img {
   height: auto;
 }
 
+header .social-icons img {
+  width: 16px !important;
+  height: 16px !important;
+  max-width: 16px !important;
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 4px;
+}
+
 header p {
   line-height: 1.5;
 }
