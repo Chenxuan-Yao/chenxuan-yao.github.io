@@ -8,7 +8,6 @@ description: Chenxuan Yao is a Ph.D. student at Huazhong University of Science a
 
 **Huazhong University of Science and Technology**, Wuhan, China  
 *Ph.D. in Computer Science and Technology, 2025 – Present*
-Research interests: AI infrastructure, Storage for AI.
 
 **Huazhong University of Science and Technology**, Wuhan, China  
 *B.S. in Computer Science and Technology, 2021 – 2025*
