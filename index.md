@@ -16,29 +16,33 @@ Research interests: AI infrastructure, Storage for AI.
 
 ## Publications
 
-- **Chenxuan Yao**, F. Liu, Y. Hu, Z. Liu, X. Zheng, W. Zhou.  
+- **Chenxuan Yao**, F. Liu, Y. Hu, Z. Liu, et al.   
   **LowDiff: Efficient Frequent Checkpointing via Low-Cost Differential for High-Performance Distributed Training Systems.**  
-  *SC, 2025.*
+  *SC, 2025. (The first CCF-A systems conference paper led by an undergraduate first author from HUST.)*
+
+<!-- - **Chenxuan Yao**, L. Luo, E. Xu, Y. Hu, et al.   
+  **Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU.**  
+  *FAST, 2027. (CCF A)* -->
 
 - L. Wang, Y. Hu, Z. Duan, M. Li, **Chenxuan Yao**, et al.  
   **SpotCC: Facilitating Coded Computation for Prediction Serving Systems on Spot Instances.**  
-  *HPCA, 2026.*
+  *HPCA, 2026. (CCF A)*
 
 - F. Liu, Y. Hu, M. Li, L. Wang, **Chenxuan Yao**, Z. Yu, D. Feng.  
   **Erasure-Coded Prefix KV Cache for Optimizing Load Balancing in Large Language Model Serving.**  
-  *DAC, 2026.*
-
-- M. Li, Y. Hu, L. Wang, **Chenxuan Yao**, P. C. Lee, D. Feng.  
-  **COAR: Computation-Aware Erasure-Coded Repair in Storage Clusters for Distributed Data Analytics.**  
-  *ICDCS, 2026.*
-
-- X. Zheng, Y. Hu, Z. Ming, **Chenxuan Yao**, W. Zhou, et al.  
-  **Saving Memory via Residual Reduction for DNN Training with Compressed Communication.**  
-  *Euro-Par, 2025.*
+  *DAC, 2026. (CCF A)*
 
 - Z. Ming, Y. Hu, W. Zhou, X. Zheng, **Chenxuan Yao**, D. Feng.  
   **ADTopk: All-Dimension Top-k Compression for High-Performance Data-Parallel DNN Training.**  
-  *HPDC, 2024.*
+  *HPDC, 2024. (CCF A)*
+
+- M. Li, Y. Hu, L. Wang, **Chenxuan Yao**, P. C. Lee, D. Feng.  
+  **COAR: Computation-Aware Erasure-Coded Repair in Storage Clusters for Distributed Data Analytics.**  
+  *ICDCS, 2026. (CCF B)*
+
+- X. Zheng, Y. Hu, Z. Ming, **Chenxuan Yao**, W. Zhou, et al.  
+  **Saving Memory via Residual Reduction for DNN Training with Compressed Communication.**  
+  *Euro-Par, 2025. (CCF B)*
 
 - X. Han, A. Liu, **Chenxuan Yao**, Y. Fan, K. He.  
   **Sampling-based fast gradient rescaling method for highly transferable adversarial attacks.**  
@@ -46,15 +50,22 @@ Research interests: AI infrastructure, Storage for AI.
 
 ## Honors
 
-- Outstanding Graduate (优秀毕业生)
 - National Encouragement Scholarship (国家励志奖学金)
-- Outstanding Undergraduate Student (本科生特优生)
+- Outstanding Graduate (优秀毕业生)
+- University-level Three-Good Student (校三好学生)
+- Distinguished Undergraduate Student (本科生特优生)
 - Outstanding Student Leader (优秀学生干部)
-- University-level Outstanding Student (校三好学生)
+- Outstanding Volunteer (优秀志愿者)
 - Science and Technology Innovation Scholarship (科技创新奖学金)
 - Academic Excellence Scholarship (学习优秀奖学金)
 
+## Experience
+
+- **Huawei I/O and Fabric Lab (ICT BG):** Intern, Shanghai, China (Aug. 2026 – Dec. 2026) — *Outstanding Intern*
+- **Huawei Storage Media Lab (ICT BG):** Intern, Shanghai, China (Mar. 2026 – Jul. 2026) — *Outstanding Intern*
+- **Intellinine:** Intern, Wuhan, China (Dec. 2024 – Jun. 2025)
+
 ## Skills
 
-- **Programming:** Python, C++, Cuda
-- **Interests:** Swimming, Cooking, Badminton
+- **Programming:** Python, C++, CUDA
+- **Interests:** Swimming, Cooking, and Cantonese Music (e.g., Kay Tse, Miriam Yeung, AGA, and Gin Lee).
