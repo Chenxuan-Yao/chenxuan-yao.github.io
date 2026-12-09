@@ -18,9 +18,9 @@ description: Chenxuan Yao is a Ph.D. student at Huazhong University of Science a
   **LowDiff: Efficient Frequent Checkpointing via Low-Cost Differential for High-Performance Distributed Training Systems.**  
   *SC, 2025. (The First CCF-A systems paper led by an undergrad from HUST)*
 
-<!-- - **Chenxuan Yao**, L. Luo, E. Xu, Y. Hu, et al.   
+- **Chenxuan Yao**, L. Luo, E. Xu, Y. Hu, et al.   
   **Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU.**  
-  *FAST, 2027. (CCF A)* -->
+  *FAST, 2027. (CCF A)*
 
 - L. Wang, Y. Hu, Z. Duan, M. Li, **Chenxuan Yao**, et al.  
   **SpotCC: Facilitating Coded Computation for Prediction Serving Systems on Spot Instances.**  
