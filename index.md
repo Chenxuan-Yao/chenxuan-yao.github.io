@@ -7,7 +7,7 @@ description: Chenxuan Yao is a Ph.D. student at Huazhong University of Science a
 ## Education
 
 **Huazhong University of Science and Technology**, Wuhan, China  
-*Ph.D. in Computer Science and Technology, 2025 – Present*
+*Ph.D. in Computer Science and Technology, 2025 – Present*  
 Advisor: [Prof. Yuchong Hu](http://yuchonghu.com/)
 
 **Huazhong University of Science and Technology**, Wuhan, China  
